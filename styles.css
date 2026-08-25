@@ -356,7 +356,7 @@ button {
 .hero-title {
   position: absolute;
   z-index: 1;
-  top: 29%;
+  top: 44%;
   left: 50%;
   width: 100%;
   margin: 0;
@@ -382,17 +382,18 @@ button {
   bottom: -2.5%;
   left: 50%;
   width: auto;
-  height: min(78vh, 730px);
+  height: min(94vh, 1000px);
   max-width: 62vw;
+  opacity: 0;
   filter: drop-shadow(0 28px 24px rgba(0, 0, 0, 0.16));
-  mix-blend-mode: multiply;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 13%, #000 87%, transparent 100%);
-  mask-image: linear-gradient(90deg, transparent 0%, #000 13%, #000 87%, transparent 100%);
   object-fit: contain;
   transform: translateX(calc(-50% + var(--mx) * 0.42)) translateY(calc(var(--my) * 0.28));
   transform-origin: bottom center;
-  animation: hero-in 1.35s 0.15s both var(--ease);
   pointer-events: none;
+}
+
+.hero-model.is-ready {
+  animation: hero-in 1.35s 0.15s both var(--ease);
 }
 
 .hero-orbit {
@@ -1909,7 +1910,7 @@ dialog::backdrop {
   }
 
   .hero-title {
-    top: 18%;
+    top: 30%;
     font-size: 18.8vw;
     line-height: .72;
   }
@@ -2038,14 +2039,14 @@ dialog::backdrop {
   }
 
   .hero-title {
-    top: 16%;
+    top: 22%;
     font-size: 19.1vw;
   }
 
   .hero-model {
-    bottom: 24%;
-    left: 53%;
-    height: 53%;
+    bottom: 18%;
+    left: 52%;
+    height: 72%;
   }
 
   .hero-orbit {

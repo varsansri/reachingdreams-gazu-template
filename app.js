@@ -160,6 +160,7 @@ let toastTimer;
 boot();
 
 async function boot() {
+  initializeHeroCutout();
   initializeInteractions();
   initializeMotion();
 
@@ -184,6 +185,77 @@ async function boot() {
     }, 120);
   }
 
+}
+
+function initializeHeroCutout() {
+  const canvas = document.querySelector("#hero-model");
+  if (!canvas) return;
+
+  const context = canvas.getContext("2d", { willReadFrequently: true });
+  const source = new Image();
+  source.decoding = "async";
+
+  source.addEventListener("load", () => {
+    canvas.width = source.naturalWidth;
+    canvas.height = source.naturalHeight;
+    context.drawImage(source, 0, 0);
+
+    const frame = context.getImageData(0, 0, canvas.width, canvas.height);
+    const pixels = frame.data;
+    const width = canvas.width;
+    const height = canvas.height;
+    const pixelCount = width * height;
+    const backdrop = new Uint8Array(pixelCount);
+    const queue = new Int32Array(pixelCount);
+    let head = 0;
+    let tail = 0;
+
+    const isBackdrop = (pixel) => {
+      const offset = pixel * 4;
+      const red = pixels[offset];
+      const green = pixels[offset + 1];
+      const blue = pixels[offset + 2];
+      const luminance = red * .2126 + green * .7152 + blue * .0722;
+      return luminance > 198 && Math.max(red, green, blue) - Math.min(red, green, blue) < 32;
+    };
+
+    const enqueue = (pixel) => {
+      if (backdrop[pixel] || !isBackdrop(pixel)) return;
+      backdrop[pixel] = 1;
+      queue[tail++] = pixel;
+    };
+
+    for (let x = 0; x < width; x += 1) {
+      enqueue(x);
+      enqueue((height - 1) * width + x);
+    }
+    for (let y = 1; y < height - 1; y += 1) {
+      enqueue(y * width);
+      enqueue(y * width + width - 1);
+    }
+
+    while (head < tail) {
+      const pixel = queue[head++];
+      const x = pixel % width;
+      if (x > 0) enqueue(pixel - 1);
+      if (x < width - 1) enqueue(pixel + 1);
+      if (pixel >= width) enqueue(pixel - width);
+      if (pixel < pixelCount - width) enqueue(pixel + width);
+    }
+
+    for (let pixel = 0; pixel < pixelCount; pixel += 1) {
+      if (backdrop[pixel]) pixels[pixel * 4 + 3] = 0;
+    }
+
+    context.putImageData(frame, 0, 0);
+    canvas.classList.add("is-ready");
+  }, { once: true });
+
+  source.addEventListener("error", () => {
+    console.warn("The hero cutout source could not be loaded.");
+  }, { once: true });
+
+  source.src = canvas.dataset.source;
 }
 
 function readStore(key, fallback) {
