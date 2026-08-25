@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a0a0a">
+    <meta
+      name="description"
+      content="Reaching Dreams — an editorial streetwear concept built around heavyweight everyday essentials."
+    >
+    <meta property="og:title" content="Reaching Dreams — Wear What You Believe">
+    <meta
+      property="og:description"
+      content="A monochrome editorial storefront concept for Reaching Dreams."
+    >
+    <meta property="og:image" content="assets/editorial/campaign-banner.png">
+    <link rel="icon" href="assets/rd-favicon.png">
+    <link rel="preload" href="assets/editorial/hero-walk-v2.png" as="image">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+    <title>Reaching Dreams — Editorial Store Concept</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page-progress" aria-hidden="true"><span></span></div>
+
+    <div class="announcement" aria-label="Store announcement">
+      <p>New drop live — 8 original pieces · Free shipping over ₹999</p>
+      <nav aria-label="Utility links">
+        <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://xu3h0v-gg.myshopify.com/pages/track-order" target="_blank" rel="noreferrer">Track order</a>
+        <a href="#footer">Help</a>
+      </nav>
+    </div>
+
+    <header class="site-header" id="site-header">
+      <button class="icon-button menu-trigger" type="button" aria-label="Open menu" aria-controls="mobile-menu">
+        <svg aria-hidden="true"><use href="#icon-menu"></use></svg>
+      </button>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="active" href="#home">Home</a>
+        <a href="#new-drops">New drops</a>
+        <a href="#shop" data-filter-link="bestsellers">Bestsellers</a>
+        <a href="#shop" data-filter-link="Oversized T-Shirts">Oversized</a>
+        <a href="#shop" data-filter-link="T-Shirts">Graphic tees</a>
+      </nav>
+
+      <a class="wordmark" href="#home" aria-label="Reaching Dreams home">
+        <span>Reaching</span>
+        <span>Dreams</span>
+      </a>
+
+      <nav class="header-actions" aria-label="Store actions">
+        <button class="action-button" type="button" data-open-search aria-label="Search">
+          <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+          <span>Search</span>
+        </button>
+        <a class="action-button account-action" href="https://xu3h0v-gg.myshopify.com/account" target="_blank" rel="noreferrer">
+          <svg aria-hidden="true"><use href="#icon-user"></use></svg>
+          <span>Login</span>
+        </a>
+        <button class="action-button wishlist-action" type="button" data-show-wishlist>
+          <svg aria-hidden="true"><use href="#icon-heart"></use></svg>
+          <span>Wishlist</span>
+          <span class="action-count" data-wishlist-count>0</span>
+        </button>
+        <button class="action-button" type="button" data-open-cart aria-label="Open bag">
+          <svg aria-hidden="true"><use href="#icon-bag"></use></svg>
+          <span>Bag</span>
+          <span class="action-count" data-cart-count>0</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-grain" aria-hidden="true"></div>
+        <div class="hero-kicker reveal">
+          <span>Fashion that moves with you.</span>
+          <i aria-hidden="true"></i>
+        </div>
+
+        <h1 class="hero-title" id="hero-title" aria-label="Reaching Dreams">
+          <span class="hero-word hero-word-top">Reaching</span>
+          <span class="hero-word hero-word-bottom">Dreams</span>
+        </h1>
+
+        <div class="hero-orbit" aria-hidden="true"></div>
+        <img
+          class="hero-model"
+          src="assets/editorial/hero-walk-v2.png"
+          alt="Editorial model in an oversized black T-shirt walking in profile"
+          width="968"
+          height="1624"
+        >
+
+        <div class="hero-actions reveal">
+          <a class="button button-dark magnetic" href="#shop">Shop now</a>
+          <a class="text-link" href="#new-drops">
+            Explore new in
+            <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+          </a>
+        </div>
+
+        <div class="hero-meta reveal">
+          <span>Drop 01</span>
+          <strong>Dreamers<br>Department<br>2026</strong>
+          <i aria-hidden="true"></i>
+        </div>
+
+        <span class="hero-index" aria-hidden="true">RD / 001</span>
+      </section>
+
+      <section class="category-band" aria-label="Shop by collection">
+        <a class="category-card reveal" href="#shop" data-filter-link="Oversized T-Shirts">
+          <figure>
+            <img src="assets/editorial/category-oversized.png" alt="Model wearing a black oversized T-shirt" loading="lazy">
+          </figure>
+          <div>
+            <span class="category-number">01</span>
+            <h2>Oversized</h2>
+            <p>Heavy cotton. Easy proportions. Built to move.</p>
+            <span class="category-link">Shop oversized <b>↗</b></span>
+          </div>
+        </a>
+
+        <a class="category-card reveal" href="#shop" data-filter-link="T-Shirts">
+          <figure>
+            <img src="assets/editorial/category-graphics.png" alt="Model wearing an off-white relaxed T-shirt" loading="lazy">
+          </figure>
+          <div>
+            <span class="category-number">02</span>
+            <h2>Graphic tees</h2>
+            <p>Ideas worth wearing, printed on everyday staples.</p>
+            <span class="category-link">Shop graphics <b>↗</b></span>
+          </div>
+        </a>
+
+        <a class="category-card reveal" href="#new-drops" data-filter-link="new-drops">
+          <figure>
+            <img src="assets/editorial/category-everyday.png" alt="Model wearing a washed gray heavyweight T-shirt" loading="lazy">
+          </figure>
+          <div>
+            <span class="category-number">03</span>
+            <h2>New drop</h2>
+            <p>The latest graphics, fits and washed neutrals.</p>
+            <span class="category-link">Explore drop <b>↗</b></span>
+          </div>
+        </a>
+      </section>
+
+      <section class="campaign" aria-labelledby="campaign-title">
+        <img
+          class="campaign-image"
+          src="assets/editorial/campaign-banner.png"
+          alt="Monochrome editorial portrait of a model in a black overshirt"
+          loading="lazy"
+        >
+        <div class="campaign-shade" aria-hidden="true"></div>
+        <div class="campaign-copy reveal">
+          <span class="eyebrow">New season / Drop 01</span>
+          <h2 id="campaign-title">Quiet<br>moves.<br><em>Loud</em> dreams.</h2>
+          <p>Clothes for the hours nobody sees—the work, the waiting, the becoming.</p>
+          <a class="button button-light magnetic" href="#new-drops">Explore collection</a>
+        </div>
+        <p class="campaign-caption" aria-hidden="true">Reaching Dreams® / Bengaluru, India</p>
+      </section>
+
+      <section class="trust-strip" aria-label="Store promises">
+        <article class="trust-item reveal">
+          <svg aria-hidden="true"><use href="#icon-truck"></use></svg>
+          <div><strong>Fast delivery</strong><span>Quick &amp; safe shipping</span></div>
+        </article>
+        <article class="trust-item reveal">
+          <svg aria-hidden="true"><use href="#icon-box"></use></svg>
+          <div><strong>Easy returns</strong><span>Within 7 days</span></div>
+        </article>
+        <article class="trust-item reveal">
+          <svg aria-hidden="true"><use href="#icon-check"></use></svg>
+          <div><strong>Quality assured</strong><span>Heavy cotton, lasting print</span></div>
+        </article>
+        <article class="trust-item reveal">
+          <svg aria-hidden="true"><use href="#icon-lock"></use></svg>
+          <div><strong>Secure payment</strong><span>Protected checkout</span></div>
+        </article>
+      </section>
+
+      <section class="shop-section" id="shop" aria-labelledby="shop-title">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">The wardrobe / 01—08</span>
+            <h2 id="shop-title">Best of Reaching Dreams</h2>
+          </div>
+          <div class="shop-controls" role="group" aria-label="Filter products">
+            <button class="filter-button active" type="button" data-filter="all">All</button>
+            <button class="filter-button" type="button" data-filter="bestsellers">Bestsellers</button>
+            <button class="filter-button" type="button" data-filter="Oversized T-Shirts">Oversized</button>
+            <button class="filter-button" type="button" data-filter="T-Shirts">Graphics</button>
+          </div>
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No pieces found in this edit.</p>
+      </section>
+
+      <section class="manifesto" aria-label="Brand manifesto">
+        <div class="manifesto-topline">
+          <span>For the self-made</span>
+          <span>Since day one</span>
+          <span>Keep reaching</span>
+        </div>
+        <div class="manifesto-words" aria-hidden="true">
+          <span class="outline">Dreams</span>
+          <span>Don't</span>
+          <span>Wait.</span>
+        </div>
+        <div class="manifesto-note reveal">
+          <span>Our point of view</span>
+          <p>You do not need permission to begin. You need one honest step, then another.</p>
+        </div>
+        <img
+          src="assets/cutouts/dream-loud-oversized-tee.png"
+          alt="Dream Loud oversized T-shirt"
+          loading="lazy"
+        >
+      </section>
+
+      <section class="new-drops" id="new-drops" aria-labelledby="new-title">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Freshly landed</span>
+            <h2 id="new-title">New drops</h2>
+          </div>
+          <a class="text-link" href="#shop" data-filter-link="new-drops">
+            View the full drop
+            <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+          </a>
+        </div>
+        <div class="new-rail" id="new-grid"></div>
+      </section>
+
+      <section class="ticker" aria-label="Brand message">
+        <div class="ticker-track" aria-hidden="true">
+          <span>Wear what you believe</span><i>✦</i><span>Heavyweight cotton</span><i>✦</i><span>Dream louder</span><i>✦</i>
+          <span>Wear what you believe</span><i>✦</i><span>Heavyweight cotton</span><i>✦</i><span>Dream louder</span><i>✦</i>
+        </div>
+      </section>
+
+      <section class="newsletter" aria-labelledby="newsletter-title">
+        <div class="reveal">
+          <span class="eyebrow">Private frequency</span>
+          <h2 id="newsletter-title">Letters for dreamers.</h2>
+          <p>Early access, new drops and a useful reminder to keep going.</p>
+        </div>
+        <form class="newsletter-form reveal" id="newsletter-form">
+          <label class="sr-only" for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="Email address" autocomplete="email" required>
+          <button type="submit" aria-label="Join the email list">
+            Join the list
+            <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="#home">Reaching Dreams</a>
+        <p>Original streetwear for people building something of their own.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <strong>Shop</strong>
+          <a href="#new-drops">New drops</a>
+          <a href="#shop" data-filter-link="bestsellers">Bestsellers</a>
+          <a href="#shop" data-filter-link="Oversized T-Shirts">Oversized tees</a>
+        </div>
+        <div>
+          <strong>Help</strong>
+          <a href="https://xu3h0v-gg.myshopify.com/pages/contact" target="_blank" rel="noreferrer">Contact</a>
+          <a href="https://xu3h0v-gg.myshopify.com/policies/shipping-policy" target="_blank" rel="noreferrer">Shipping</a>
+          <a href="https://xu3h0v-gg.myshopify.com/policies/refund-policy" target="_blank" rel="noreferrer">Returns</a>
+        </div>
+        <div>
+          <strong>Follow</strong>
+          <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a>
+          <a href="https://xu3h0v-gg.myshopify.com" target="_blank" rel="noreferrer">Live Shopify store ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Reaching Dreams</span>
+        <span>Concept template — not the live storefront</span>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <dialog class="sheet mobile-menu" id="mobile-menu" aria-labelledby="mobile-menu-title">
+      <div class="sheet-head">
+        <span id="mobile-menu-title">Menu / RD</span>
+        <button class="icon-button" type="button" data-close-dialog aria-label="Close menu">
+          <svg aria-hidden="true"><use href="#icon-close"></use></svg>
+        </button>
+      </div>
+      <nav aria-label="Mobile navigation">
+        <a href="#home"><span>01</span>Home</a>
+        <a href="#new-drops"><span>02</span>New drops</a>
+        <a href="#shop" data-filter-link="bestsellers"><span>03</span>Bestsellers</a>
+        <a href="#shop" data-filter-link="Oversized T-Shirts"><span>04</span>Oversized</a>
+        <a href="#shop" data-filter-link="T-Shirts"><span>05</span>Graphic tees</a>
+      </nav>
+      <p>Wear what you believe.</p>
+    </dialog>
+
+    <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+      <div class="search-inner">
+        <div class="search-top">
+          <span id="search-title">Search the collection</span>
+          <button class="icon-button" type="button" data-close-dialog aria-label="Close search">
+            <svg aria-hidden="true"><use href="#icon-close"></use></svg>
+          </button>
+        </div>
+        <label class="search-field">
+          <span class="sr-only">Search products</span>
+          <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+          <input id="search-input" type="search" placeholder="Type to search…" autocomplete="off">
+        </label>
+        <div class="search-results" id="search-results">
+          <p>Try “oversized”, “black” or “Founder Era”.</p>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="quick-view" id="quick-view" aria-labelledby="quick-title">
+      <button class="quick-close icon-button" type="button" data-close-dialog aria-label="Close quick view">
+        <svg aria-hidden="true"><use href="#icon-close"></use></svg>
+      </button>
+      <div id="quick-content"></div>
+    </dialog>
+
+    <div class="drawer-backdrop" data-close-cart></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-labelledby="cart-title" aria-hidden="true">
+      <div class="cart-head">
+        <h2 id="cart-title">Your bag <span data-cart-count>0</span></h2>
+        <button class="icon-button" type="button" data-close-cart aria-label="Close bag">
+          <svg aria-hidden="true"><use href="#icon-close"></use></svg>
+        </button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-foot">
+        <div><span>Subtotal</span><strong id="cart-total">₹0</strong></div>
+        <a class="button button-dark" href="https://xu3h0v-gg.myshopify.com" target="_blank" rel="noreferrer">Continue at Shopify ↗</a>
+        <small>This concept bag is saved on this device. Final availability and checkout are handled by Shopify.</small>
+      </div>
+    </aside>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <svg class="svg-sprite" aria-hidden="true">
+      <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/></symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol>
+      <symbol id="icon-user" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 21c.4-4.2 2.8-6.3 7-6.3s6.6 2.1 7 6.3"/></symbol>
+      <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 5.8c-1.8-2-5-1.7-6.8.3L12 8.3l-2-2.2C8.2 4.1 5 3.8 3.2 5.8c-1.9 2.2-1.5 5.5.4 7.4L12 21l8.4-7.8c1.9-1.9 2.3-5.2.4-7.4Z"/></symbol>
+      <symbol id="icon-bag" viewBox="0 0 24 24"><path d="M5 8.5h14l-1 13H6l-1-13Z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h15M14 6l6 6-6 6"/></symbol>
+      <symbol id="icon-truck" viewBox="0 0 24 24"><path d="M3 5h11v11H3zM14 9h4l3 3v4h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+      <symbol id="icon-box" viewBox="0 0 24 24"><path d="m4 7 8-4 8 4-8 4-8-4Z"/><path d="M4 7v10l8 4 8-4V7M12 11v10"/></symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.5L16 9"/></symbol>
+      <symbol id="icon-lock" viewBox="0 0 24 24"><rect x="5" y="9" width="14" height="12" rx="1"/><path d="M8.5 9V6.5a3.5 3.5 0 0 1 7 0V9"/></symbol>
+    </svg>
+  </body>
+</html>
